@@ -8,12 +8,12 @@ import org.junit.jupiter.api.Test;
 class StudentTest {
     @Test
     void validStudentStoresAndNormalizesInput() {
-        Student student = new Student(" S1001 ", " Ada Yılmaz ", " ada@example.edu ");
+        Student student = new Student(" S1001 ", " Nurgül Altınok ", " nurgul.altinok@example.edu ");
 
         assertAll(
                 () -> assertEquals("S1001", student.getStudentId()),
-                () -> assertEquals("Ada Yılmaz", student.getName()),
-                () -> assertEquals("ada@example.edu", student.getEmail())
+                () -> assertEquals("Nurgül Altınok", student.getName()),
+                () -> assertEquals("nurgul.altinok@example.edu", student.getEmail())
         );
     }
 }
